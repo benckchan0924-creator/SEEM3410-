@@ -1,5 +1,5 @@
 # SEEM3410-
-# Revised Shenzhen Bay study
+
 Install Python dependencies with python -m pip install -r requirements.txt. Run python final_report.py in the extracted directory. Export the resulting SEEM3410_Final_Submission.docx with Word or with soffice --headless --convert-to pdf SEEM3410_Final_Submission.docx. The submitted PDF was exported with LibreOffice.
  
 model.py implements the event engine. run.py and report.py reproduce the original pilot and reference experiments. merge_report.py creates the revised document from base.docx (the original narrative and layout), reproduces the supplementary scenarios, and verifies the official daily counts. followup.py generates 512 fresh three-policy rosters according to design.txt. The deterministic outputs include results.csv, supplement.csv, confirmation.csv, queue_profile.png and staffing.png. Editing model parameters requires reviewing the prose and tables before exporting a new study.
